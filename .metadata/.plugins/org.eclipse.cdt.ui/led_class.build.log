@@ -1,0 +1,10 @@
+20:23:29 **** Incremental Build of configuration Debug for project led_class ****
+make -j8 all 
+arm-none-eabi-size  led_class.elf 
+   text	   data	    bss	    dec	    hex	filename
+    700	     12	   1564	   2276	    8e4	led_class.elf
+Finished building: default.size.stdout
+ 
+
+20:23:29 Build Finished. 0 errors, 0 warnings. (took 302ms)
+
