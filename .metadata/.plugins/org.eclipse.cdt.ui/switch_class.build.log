@@ -1,0 +1,10 @@
+08:35:14 **** Incremental Build of configuration Debug for project switch_class ****
+make -j8 all 
+arm-none-eabi-size  switch_class.elf 
+   text	   data	    bss	    dec	    hex	filename
+    800	     20	   1564	   2384	    950	switch_class.elf
+Finished building: default.size.stdout
+ 
+
+08:35:15 Build Finished. 0 errors, 0 warnings. (took 290ms)
+

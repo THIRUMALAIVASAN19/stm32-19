@@ -1,0 +1,18 @@
+2025-12-07 00:11:33,570 [INFO] Activator:176 - 
+
+
+2025-12-07 00:11:33,586 [INFO] Activator:177 - !SESSION log4j initialized
+2025-12-07 00:11:48,657 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 
+2025-12-07 00:11:49,423 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2025-12-07 00:11:49,423 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2025-12-07 00:11:49,423 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2025-12-07 00:11:49,439 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2025-12-07 00:11:49,439 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2025-12-07 00:11:49,439 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2025-12-07 00:11:56,713 [INFO] ApplicationProperties:184 - Using Application install path: C:\Users\Admin\Desktop\stm32\STM32CubeIDE_1.19.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.15.0.202507011659
+2025-12-07 00:11:56,744 [INFO] DbMcusXml:78 - Set database path to: C:\Users\Admin\Desktop\stm32\STM32CubeIDE_1.19.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.15.0.202507011659\\db\/mcu/
+2025-12-07 00:11:56,744 [INFO] ApiDb:274 - Set plugin database path to: C:\Users\Admin\Desktop\stm32\STM32CubeIDE_1.19.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.15.0.202507011659\\db\/plugins/boardmanager/
+2025-12-07 00:11:56,744 [WARN] ApiDb:259 - Overriding images path with different value:  => C:\Users\Admin\Desktop\stm32\STM32CubeIDE_1.19.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.15.0.202507011659\\db\/plugins/mcufinder/images/
+2025-12-07 00:11:56,760 [INFO] ApiDb:250 - Set database path to: C:\Users\Admin\.stmcufinder\plugins\mcufinder//mcu/
+2025-12-07 00:11:56,760 [INFO] DbMcusAds:125 - Set database path to: C:\Users\Admin\.stmcufinder\plugins\mcufinder//mcu/
+2025-12-07 00:11:56,760 [INFO] CrossReferenceDbSqlite:203 - Set database path to: C:\Users\Admin\.stmcufinder\plugins\mcufinder//mcu/cs/
