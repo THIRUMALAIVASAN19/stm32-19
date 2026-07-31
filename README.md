@@ -1,44 +1,64 @@
-# STM32-19 Firmware Examples
+# STM32 Firmware Portfolio
 
-This repository contains various firmware examples and experiments for STM32 microcontrollers, including interrupt handlers, bit-banding examples, task scheduling, peripheral interfaces, and basic embedded tasks.
+Bare-metal and HAL-based firmware examples and projects built while learning
+STM32 register-level and RTOS-based embedded development, primarily on
+Nucleo-L432KC and STM32F103 boards.
 
-This set of examples is intended to demonstrate both basic and intermediate usage of STM32 hardware features using organized source files and practical embedded C code.
+## Projects
 
----
+Larger, self-contained builds — start here.
 
-##  Included Modules & Examples
+| Project | Description |
+|---|---|
+| [Smart IoT Node](projects/smart-iot-node) | *(add a one-line description)* |
+| [OTG HG Task](projects/otg-hg-task) | *(add a one-line description)* |
+| [UART DMA Command Console](projects/uart-dma-command-console) | HAL-based command console driven over UART using DMA |
 
-The repository includes multiple example source files. Each file focuses on a specific concept or peripheral feature:
+## Peripherals
 
-| Module / File | Description |
-|---------------|-------------|
-| `hello_world` | Simple project demonstrating basic setup and output. |
-| `interrupt_priority` | Example showing interrupt priorities and nested interrupt behavior. |
-| `interrupt_spi` | SPI interrupt configuration example. |
-| `led2`, `led_class`, `led_task` | GPIO and LED control modules with task-based structure. |
-| `Bit_banding` | Demonstrates bit-band memory manipulation for atomic bit operations. |
-| `FreeRTOS_Project` | A demo free-RTOS project setup (if applicable). |
-| `stack`, `priority_task_1`, `switch_task` | Examples illustrating task switching or scheduling techniques. |
-| `T_bit`, `sam`, `access_level` | Miscellaneous embedded examples focused on logic and architectural concepts. |
+Focused, single-concept demos of specific STM32 peripheral features.
 
-> **Note:** Some files are standalone examples showing specific features of the STM32 architecture, such as interrupt handling, bit-banding, and task switching.
+| Folder | Covers |
+|---|---|
+| [peripherals/gpio-led](peripherals/gpio-led) | GPIO output, LED task/class abstractions |
+| [peripherals/interrupts](peripherals/interrupts) | Interrupt priority/nesting, SPI interrupts, UART interrupt pending |
+| [peripherals/bit-banding](peripherals/bit-banding) | Bit-band memory region, atomic bit-field access |
 
----
+## RTOS & Scheduling
 
-##  Tools & Environment
+Custom task-switching and scheduling exercises (register-level, not FreeRTOS).
 
-To build and run these examples you may need:
+- [rtos/](rtos)
 
-- **STM32CubeIDE** – Official IDE for STM32 development  
-- **ARM GCC / Toolchain** – Compiler and build tools  
-- **ST-Link / ST-Link Utility** – To flash the firmware on an STM32 board  
-- **Hardware Board** – Any STM32 discovery or Nucleo board compatible with the examples
+## System
 
----
+Exception handling, fault analysis, SVC calls, access levels, operation modes.
 
-##  How to Build & Run
+- [system/](system)
 
-1. **Clone this repository:**
+## Board-Specific
 
-   ```bash
-   git clone https://github.com/THIRUMALAIVASAN19/stm32-19.git
+- [boards/nucleo-l432kc](boards/nucleo-l432kc) — register-level and HAL variants for the same board
+
+## Getting Started
+
+- [getting-started/hello_world](getting-started/hello_world)
+
+## Tools & Environment
+
+- **STM32CubeIDE** – official IDE for STM32 development
+- **ARM GCC / Toolchain** – compiler and build tools
+- **ST-Link / ST-Link Utility** – flashing firmware to the board
+- **Hardware** – Nucleo-L432KC / STM32F103-based board
+
+## Build & Run
+
+```
+git clone https://github.com/THIRUMALAIVASAN19/stm32-firmware-portfolio.git
+```
+
+Open the relevant project folder in STM32CubeIDE, build, and flash.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
